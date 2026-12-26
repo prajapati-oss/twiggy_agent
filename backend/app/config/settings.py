@@ -38,10 +38,11 @@ class Settings(BaseSettings):
     DELIVERY_STEP_INTERVAL_SECONDS: int = 15
 
     CORS_ORIGINS: List[str] = [
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-        "http://localhost:3000",
-    ]
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:3000",
+    "https://twiggy-agent-1.onrender.com",
+]
 
 
 @lru_cache
